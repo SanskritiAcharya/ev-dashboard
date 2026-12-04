@@ -1,7 +1,20 @@
 [theme]
 base = "light"
-primaryColor = "#0072B2"
-font = "sans serif"
+primaryColor = "#1F2A37"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F5F7"
+textColor = "#1B1F24"
+font = "sans-serif"
+baseRadius = "8px"
+borderColor = "#E4E7EB"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#F8F9FA"
+secondaryBackgroundColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"
 
 [server]
 headless = true
