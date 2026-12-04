@@ -15,5 +15,3 @@ Then open http://localhost:8501 in a browser.
 - `app.py` – the dashboard
 - `data/ev_population.csv` – dataset (112,634 rows, snapshot Dec 2022)
 - `screenshots/` – screenshots of each tab used in the report
-- `EV_Dashboard_Report.docx` – the 4-page APA report
-- `build_report.py` – script that generated the report (optional)
