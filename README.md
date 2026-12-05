@@ -1,9 +1,13 @@
-# The World's Power Plants – Streamlit Dashboard
+# Global Power Plants Dashboard
 
-Interactive dashboard built on the Kaggle copy of the WRI **Global Power Plant Database v1.2**
-(https://www.kaggle.com/datasets/mathurinache/global-power-plant-database).
+**Live app:** https://global-power-plants-dashboard.streamlit.app
 
-## Run it
+**Report:** [Power_Plants_Dashboard_Report.docx](Power_Plants_Dashboard_Report.docx)
+
+An interactive Streamlit dashboard built on the Kaggle copy of the WRI **Global Power Plant Database v1.2**
+(https://www.kaggle.com/datasets/mathurinache/global-power-plant-database). It covers 29,910 power plants in 164 countries.
+
+## Run it locally
 ```
 pip install -r requirements.txt
 streamlit run app.py
@@ -11,7 +15,8 @@ streamlit run app.py
 Then open http://localhost:8501.
 
 ## Files
-- `app.py` – the dashboard (5 tabs: Map, Energy mix, Countries, When plants were built, Data quality)
-- `data/power_plants.csv` – cleaned data the app reads (29,910 plants)
-- `prep_data.py` – turns the raw Kaggle CSV (`raw/`) into `data/power_plants.csv` (needs `pycountry-convert`)
-- `screenshots/` – screenshots of every tab
+- `app.py`: the dashboard (5 tabs: Map, Energy mix, Countries, Build timeline, Data quality)
+- `data/power_plants.csv`: cleaned data the app reads
+- `prep_data.py`: turns the raw Kaggle CSV (`raw/`) into `data/power_plants.csv` (needs `pycountry-convert`)
+- `Power_Plants_Dashboard_Report.docx`: the APA report that explains the dashboard
+- `screenshots/`: screenshots of every tab
