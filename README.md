@@ -1,6 +1,6 @@
 # Olist E-Commerce Dashboard
 
-**Live app:** https://olist-ecommerce-dashboard.streamlit.app
+**Live app:** https://olist-ecommerce-dash.streamlit.app
 
 **Report:** [Olist_Ecommerce_Dashboard_Report.docx](Olist_Ecommerce_Dashboard_Report.docx)
 
