@@ -2,3 +2,4 @@
 __pycache__/
 build_report.py
 .DS_Store
+raw/
